@@ -1,3 +1,5 @@
+![Limrun Java SDK](https://raw.githubusercontent.com/limrun-inc/java-sdk/main/.github/cover.png)
+
 # Limrun Java API Library
 
 <!-- x-release-please-start-version -->
