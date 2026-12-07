@@ -31,7 +31,7 @@ configure<MavenPublishBaseExtension> {
     pom {
         name.set("Limrun API")
         description.set("An SDK library for limrun")
-        url.set("https://lim.run")
+        url.set("https://limrun.com")
 
         licenses {
             license {
