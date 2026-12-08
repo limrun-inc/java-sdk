@@ -11,8 +11,6 @@
 
 The Limrun Java SDK provides convenient access to the [Limrun REST API](https://docs.limrun.com) from applications written in Java.
 
-It is generated with [Stainless](https://www.stainless.com/).
-
 <!-- x-release-please-start-version -->
 
 The REST API documentation can be found on [docs.limrun.com](https://docs.limrun.com). Javadocs are available on [javadoc.io](https://javadoc.io/doc/com.limrun.api/limrun-java/0.1.0).

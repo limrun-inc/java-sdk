@@ -1,5 +1,3 @@
-// File generated from our OpenAPI spec by Stainless.
-
 package com.limrun.api.models.iosinstances
 
 import com.fasterxml.jackson.module.kotlin.jacksonTypeRef
