@@ -1,5 +1,3 @@
-// File generated from our OpenAPI spec by Stainless.
-
 package com.limrun.api.services.async
 
 import com.limrun.api.TestServerExtension
